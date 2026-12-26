@@ -1,0 +1,25 @@
+{
+  "name": "customs-entry-preflight",
+  "version": "1.0.0",
+  "description": "Deterministic US post-de minimis Entry Type 11 doc reconciler, ISO 6346 container check-digit validator, UN/LOCODE verifier, Incoterms 2020 valuation gate, and Entry Type 11 vs Type 01 classifier. Zero dependencies, zero LLM calls.",
+  "transport": "stdio",
+  "command": "python",
+  "args": ["mcp_server.py"],
+  "tools": [
+    "reconcile_shipment_docs",
+    "validate_trade_identifiers",
+    "classify_us_entry_type"
+  ],
+  "tags": [
+    "customs",
+    "cbp",
+    "entry-type-11",
+    "de-minimis",
+    "iso-6346",
+    "unlocode",
+    "incoterms-2020",
+    "htsus",
+    "trade-compliance",
+    "mcp"
+  ]
+}

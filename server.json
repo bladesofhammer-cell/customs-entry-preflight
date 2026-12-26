@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bladesofhammer-cell/customs-entry-preflight",
+  "title": "Customs Entry Preflight",
+  "description": "US Entry Type 11 preflight reconciler, ISO 6346 container validator, and Incoterms 2020 gate.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bladesofhammer-cell.github.io/catalog/",
+  "repository": {
+    "url": "https://github.com/bladesofhammer-cell/customs-entry-preflight",
+    "source": "github",
+    "id": "1512702141"
+  },
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "transport": "stdio",
+      "entrypoint": "python mcp_server.py",
+      "sampleFeedUrl": "https://bladesofhammer-cell.github.io/feeds/customs-entry-preflight.json",
+      "tools": [
+        "reconcile_shipment_docs",
+        "validate_trade_identifiers",
+        "classify_us_entry_type"
+      ],
+      "distributionNote": "Run from source via stdio (`python mcp_server.py`) or self-host via Dockerfile. Add a PyPI/OCI package or /mcp Streamable HTTP endpoint before publishing to registry.modelcontextprotocol.io."
+    }
+  }
+}
